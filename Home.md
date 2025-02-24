@@ -4,3 +4,5 @@
 **# Welcome to the BlogMultiplatform wiki!**
 
 * this is test start
+
+second page [arch page](https://github.com/javad0470/BlogMultiplatform/wiki/second-page-(arch))
